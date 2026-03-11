@@ -416,7 +416,7 @@ export default function VRFCool() {
           </div>
 
           {/* Stats bar */}
-          <div className="hero-stats" style={{ borderRadius: 20, padding: "20px 28px", background: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.28)", backdropFilter: "blur(20px) saturate(180%)", WebkitBackdropFilter: "blur(20px) saturate(180%)", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.22)" }}>
+          {/* <div className="hero-stats" style={{ borderRadius: 20, padding: "20px 28px", background: "rgba(255,255,255,0.12)", border: "1px solid rgba(255,255,255,0.28)", backdropFilter: "blur(20px) saturate(180%)", WebkitBackdropFilter: "blur(20px) saturate(180%)", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.22)" }}>
             {[["15K+", "Units Installed"], ["18+", "Years"], ["98%", "Satisfaction"], ["40%", "Energy Saved"]].map(([v, l], i) => (
               <div key={l} style={{ display: "contents" }}>
                 {i > 0 && <div style={{ width: 1, height: 36, flexShrink: 0, margin: "0 4px", background: "rgba(255,255,255,0.18)" }} />}
@@ -426,7 +426,7 @@ export default function VRFCool() {
                 </div>
               </div>
             ))}
-          </div>
+          </div> */}
         </div>
 
         {/* Slide dots */}
